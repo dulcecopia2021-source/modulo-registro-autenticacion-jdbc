@@ -6,12 +6,12 @@ import java.sql.SQLException;
 
 public class ConexionBD {
 
-    private static final String URL =
-            "jdbc:mysql://localhost:3306/plataforma_recetas_saludables";
+   private static final String URL =
+"jdbc:mysql://127.0.0.1:3306/plataforma_recetas_saludables";
 
     private static final String USUARIO = "root";
 
-    private static final String PASSWORD = "";
+    private static final String PASSWORD = "root";
 
     public static Connection conectar() {
 
